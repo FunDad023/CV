@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-labelledby="title desc">
+  <title id="title">Nhịp Cầu — một lời chào, một kết nối</title>
+  <desc id="desc">Biểu tượng chat màu xanh ngọc từ favicon.svg được đặt làm điểm nhấn chính trong ảnh dự án.</desc>
+  <defs>
+    <linearGradient id="mint-bg" x2="1" y2="1"><stop stop-color="#f2fbf9"/><stop offset="1" stop-color="#dcefeb"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#b8e9e2" stop-opacity=".72"/><stop offset="1" stop-color="#dff3ef" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#357b79" flood-opacity=".19"/></filter>
+  </defs>
+  <rect width="1000" height="700" fill="url(#mint-bg)"/>
+  <circle cx="500" cy="310" r="310" fill="url(#halo)"/><circle cx="500" cy="300" r="228" fill="none" stroke="#9fd6d0" stroke-opacity=".35" stroke-width="1.5"/><circle cx="500" cy="300" r="190" fill="none" stroke="#84c7c0" stroke-opacity=".28" stroke-width="1" stroke-dasharray="3 12"/>
+  <path d="M103 128h42m710 422h42" stroke="#7cbdb7" stroke-width="2" stroke-linecap="round"/><circle cx="163" cy="128" r="4" fill="#e7a682"/><circle cx="841" cy="550" r="4" fill="#e7a682"/>
+  <text x="500" y="77" text-anchor="middle" fill="#639d98" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.6">MỘT DỰ ÁN CỦA MÌNH</text>
+  <g transform="rotate(-10 198 311)"><rect x="92" y="261" width="171" height="98" rx="26" fill="#fff" fill-opacity=".78" stroke="#bde2dc" stroke-width="2"/><circle cx="130" cy="310" r="7" fill="#83c9c1"/><circle cx="157" cy="310" r="7" fill="#83c9c1"/><circle cx="184" cy="310" r="7" fill="#83c9c1"/><path d="M133 359v19l24-20" fill="#fff" fill-opacity=".78" stroke="#bde2dc" stroke-width="2" stroke-linejoin="round"/></g>
+  <g transform="rotate(9 807 280)"><rect x="733" y="239" width="143" height="82" rx="24" fill="#fff" fill-opacity=".72" stroke="#bde2dc" stroke-width="2"/><path d="M763 279h83" stroke="#8bc9c2" stroke-width="5" stroke-linecap="round"/><path d="M763 296h53" stroke="#c2e3de" stroke-width="5" stroke-linecap="round"/><path d="M834 320v17l-20-18" fill="#fff" fill-opacity=".72" stroke="#bde2dc" stroke-width="2" stroke-linejoin="round"/></g>
+  <g filter="url(#shadow)" transform="translate(360 130) scale(4.375)">
+    <rect width="64" height="64" rx="20" fill="#a9e8e4"/>
+    <path d="M17 21.5A16.5 16.5 0 0 1 33.5 5C42.6 5 50 12.4 50 21.5S42.6 38 33.5 38H29l-9 7v-9.5A16.4 16.4 0 0 1 17 21.5Z" fill="#469e9d" transform="translate(0 7)"/>
+    <circle cx="25" cy="29" r="2" fill="#eafffd"/><circle cx="33" cy="29" r="2" fill="#eafffd"/><circle cx="41" cy="29" r="2" fill="#eafffd"/>
+  </g>
+  <text x="500" y="464" text-anchor="middle" fill="#285b5b" font-family="Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="-.8">nhịp cầu</text>
+  <text x="500" y="501" text-anchor="middle" fill="#638985" font-family="Arial,sans-serif" font-size="16">Kết nối bắt đầu từ một lời chào.</text>
+  <rect x="376" y="540" width="248" height="34" rx="17" fill="#fff" fill-opacity=".76" stroke="#c7e5e0"/><circle cx="397" cy="557" r="4" fill="#e7a682"/><text x="500" y="561" text-anchor="middle" fill="#70938f" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.1">KẾT NỐI RIÊNG TƯ · TRÒ CHUYỆN 1–1</text>
+</svg>

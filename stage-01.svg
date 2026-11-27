@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Giai đoạn 1 — Khám phá nhu cầu</title>
+  <desc id="desc">Sơ đồ hành trình người dùng từ tìm bạn, gửi lời mời đến trò chuyện riêng trong ứng dụng Nhịp Cầu.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fbf3e9"/><stop offset="1" stop-color="#f2dfd0"/></linearGradient>
+    <linearGradient id="path" x2="1"><stop stop-color="#d78368"/><stop offset=".55" stop-color="#d4a15e"/><stop offset="1" stop-color="#8e79b6"/></linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#78584b" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#paper)"/>
+  <circle cx="879" cy="88" r="155" fill="#edc8ad" opacity=".34"/><circle cx="75" cy="478" r="170" fill="#e8c5ae" opacity=".25"/>
+  <path d="M64 74h35" stroke="#ca755c" stroke-width="3" stroke-linecap="round"/><text x="111" y="79" fill="#a35b49" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">GIAI ĐOẠN 01 / DISCOVERY</text>
+  <text x="64" y="132" fill="#443633" font-family="Arial,sans-serif" font-size="36" font-weight="700">Bắt đầu bằng việc lắng nghe.</text>
+  <text x="66" y="162" fill="#8a7167" font-family="Arial,sans-serif" font-size="15">Tìm hiểu cách mọi người muốn kết nối an toàn và tự nhiên.</text>
+  <g transform="rotate(3 819 81)"><rect x="737" y="53" width="155" height="54" rx="13" fill="#fff9f3" stroke="#ead5c7"/><text x="755" y="76" fill="#b56c55" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.1">MỤC TIÊU</text><text x="755" y="94" fill="#624a40" font-family="Arial,sans-serif" font-size="12" font-weight="700">Kết nối riêng tư</text></g>
+  <path d="M172 308 C290 231 355 235 476 308 S671 383 788 308" fill="none" stroke="#fff8f1" stroke-width="18" stroke-linecap="round"/>
+  <path d="M172 308 C290 231 355 235 476 308 S671 383 788 308" fill="none" stroke="url(#path)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 12"/>
+  <g filter="url(#shadow)"><circle cx="185" cy="300" r="65" fill="#ca7057"/><circle cx="480" cy="300" r="65" fill="#d3a05b"/><circle cx="775" cy="300" r="65" fill="#8e79b6"/></g>
+  <circle cx="185" cy="293" r="20" fill="none" stroke="#fff8f1" stroke-width="5"/><path d="m200 308 17 17" stroke="#fff8f1" stroke-width="5" stroke-linecap="round"/><circle cx="185" cy="300" r="52" fill="none" stroke="#fff" stroke-opacity=".24"/>
+  <circle cx="468" cy="286" r="13" fill="#fff8ef"/><circle cx="494" cy="286" r="13" fill="#fff8ef"/><path d="M444 324c2-17 11-25 24-25s22 8 24 25m-2 0c2-17 11-25 24-25 11 0 19 7 22 20" fill="none" stroke="#fff8ef" stroke-width="5" stroke-linecap="round"/><circle cx="480" cy="300" r="52" fill="none" stroke="#fff" stroke-opacity=".23"/>
+  <path d="M746 281h58a8 8 0 0 1 8 8v27a8 8 0 0 1-8 8h-29l-18 13v-13h-11a8 8 0 0 1-8-8v-27a8 8 0 0 1 8-8Z" fill="none" stroke="#fff8f1" stroke-width="5" stroke-linejoin="round"/><circle cx="775" cy="300" r="52" fill="none" stroke="#fff" stroke-opacity=".23"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle"><text x="185" y="397" fill="#9c5544" font-size="12" font-weight="700" letter-spacing="1.2">01 / TÌM HIỂU</text><text x="185" y="423" fill="#493a35" font-size="19" font-weight="700">Tìm đúng người</text><text x="185" y="447" fill="#8d766c" font-size="12">Tên hiển thị · username</text><text x="480" y="397" fill="#a17a3e" font-size="12" font-weight="700" letter-spacing="1.2">02 / KẾT NỐI</text><text x="480" y="423" fill="#493a35" font-size="19" font-weight="700">Lời mời rõ ràng</text><text x="480" y="447" fill="#8d766c" font-size="12">Gửi · chấp nhận · từ chối</text><text x="775" y="397" fill="#75629c" font-size="12" font-weight="700" letter-spacing="1.2">03 / TRÒ CHUYỆN</text><text x="775" y="423" fill="#493a35" font-size="19" font-weight="700">Không gian riêng</text><text x="775" y="447" fill="#8d766c" font-size="12">Bắt đầu cuộc trò chuyện 1–1</text></g>
+  <text x="64" y="505" fill="#b1907c" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">RESEARCH NOTES</text><path d="M189 501h704" stroke="#dfc4b1" stroke-width="1"/>
+</svg>
